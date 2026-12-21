@@ -416,7 +416,7 @@ if (empty($_SESSION['credential'])):
         <form method="post">
             <input type="hidden" name="action" value="login">
             <input
-                type="text"
+                type="login"
                 name="login"
                 placeholder="<?= label('login') ?>"
                 autocomplete="username"
