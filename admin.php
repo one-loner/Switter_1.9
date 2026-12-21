@@ -768,7 +768,7 @@ unlockBlog($lock);
 
             <?php if (!empty($post['created_at'])): ?>
                 <?php $createdAt = strtotime((string)$post['created_at']); ?>
-                <p style="margin: -12px 0 12px; text-align: left; font-size: 0.85rem; color: #666;">
+                <p style="margin: 8px 0 8px; text-align: left; font-size: 0.85rem; color: #666;">
                     <?= label('published') ?>
                     <?= $createdAt !== false
                         ? date('H:i d.m.Y', $createdAt)
